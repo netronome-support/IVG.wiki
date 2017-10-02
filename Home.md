@@ -36,8 +36,8 @@ c) Create backing image for test VM's (Only done once)
 6) Test case 6 (DPDK-pktgen VM-VM uni-directional XVIO)
 7) Test Case 7 (DPDK-pktgen VM-VM uni-directional XVIO VXLAN)
 8) Test Case 8 (DPDK-Pktgen Rx -> Ixia Tx XVIO)
-11) Test Case 11 (DPDK-pktgen VM-Vm uni-directional KOVS Intel XL710)
-k) Setup test case 11
+11) Test Case 10 (DPDK-pktgen VM-Vm uni-directional KOVS Intel XL710)
+k) Setup test case 10
 r) Reboot host machines
 x) Exit
 Enter choice:
