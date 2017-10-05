@@ -12,11 +12,6 @@ git clone https://github.com/netronome-support/IVG
 >Download AOVS packages to /root of the device executing the script.  
 >If the IVG script prompts for kernel packages, they can be downloaded form the Netronome support site.
 
-### A TMUX script will help facilitate running the test cases, first make sure TMUX is installed
-```
-yum -y install tmux  (CentOS)
-apt-get install tmux  (Ubuntu)
-```
 ### Run the TMUX script to start the guided IVG
 ```
 cd /IVG/aovs2.6_B/
