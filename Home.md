@@ -1,6 +1,7 @@
 # Netronome Installation Verification Guide
 
-Various test cases are illustrated in this repo to demonstrate the advantage of Netronome Agilio Smart NIC technology and Accelerated Agilio OVS (AOVS)
+This tool helps to setup some very basic use cases to help the user get started using our product.
+Various test cases are illustrated in this repository to demonstrate the advantage of Netronome Agilio Smart NIC technology and Accelerated Agilio OVS (AOVS)
 The script can be run on one of the two devices connected back to back, or alternatively on a third device.
 
 ### To get started using this repo, first clone it:
