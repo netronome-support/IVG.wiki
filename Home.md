@@ -14,8 +14,7 @@ git clone https://github.com/netronome-support/IVG
 >If the IVG script prompts for kernel packages, they can be downloaded from the Netronome support site.
 
 ### AOVS-TC
->All AOVS-TC firmware will be up streamed in linux-firmware package if version is > RHEL 7.5 or Ubuntu 18.04. If not the 
->firmware package will need to be obtained through the Netronome support site. 
+>All AOVS-TC firmware will be up streamed in linux-firmware package if version is > RHEL 7.5 or Ubuntu 18.04. If not the firmware package will need to be obtained through the Netronome support site. 
 >https://support.netronome.com
 
 
