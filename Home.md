@@ -10,7 +10,7 @@ The script can be run on one of the two devices connected back to back, or alter
 git clone https://github.com/netronome-support/IVG
 ```
 
-###AOVS only
+### AOVS only
 #### Download AOVS packages and kernel packages from https://support.netronome.com/
 
 >Download AOVS packages to /root of the device executing the script.  
