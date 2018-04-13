@@ -11,9 +11,9 @@ git clone https://github.com/netronome-support/IVG
 ```
 
 ### AOVS only
-#### Download AOVS packages and kernel packages from https://support.netronome.com/
 
->Download AOVS packages to /root of the device executing the script.  
+>Download AOVS packages and kernel packages from https://support.netronome.com/
+>Download AOVS packages to /root directory of the device running the tool.  
 >If the IVG script prompts for kernel packages, they can be downloaded from the Netronome support site.
 
 ### AOVS-TC
