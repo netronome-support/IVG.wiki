@@ -8,14 +8,14 @@ The script can be run on one of the two devices connected back to back, or alter
 git clone https://github.com/netronome-support/IVG
 ```
 ### AOVS only
-### Download AOVS packages and kernel packages from https://support.netronome.com/
+#### Download AOVS packages and kernel packages from https://support.netronome.com/
 
 >Download AOVS packages to /root of the device executing the script.  
 >If the IVG script prompts for kernel packages, they can be downloaded form the Netronome support site.
 
 ### AOVS-TC
->All firmware will be up streamed in linux-firmware package if version is > RHEL 7.5 or Ubuntu 18.04. If not the firmware
->package will need to be obtained through the Netronome support site. 
+>All AOVS-TC firmware will be up streamed in linux-firmware package if version is > RHEL 7.5 or Ubuntu 18.04. If not the 
+>firmware package will need to be obtained through the Netronome support site. 
 >https://support.netronome.com
 
 
