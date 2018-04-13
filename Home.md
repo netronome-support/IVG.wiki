@@ -1,6 +1,6 @@
 # Netronome Installation Verification Guide
 
-Various test cases are illustrated in this repo to demonstrate the advantage of Netronome Agilio smart NIC technology and Accelerated Agilio OVS (AOVS)
+Various test cases are illustrated in this repo to demonstrate the advantage of Netronome Agilio Smart NIC technology and Accelerated Agilio OVS (AOVS)
 The script can be run on one of the two devices connected back to back, or alternatively on a third device.
 
 ### To get started using this repo, first clone it:
@@ -79,4 +79,8 @@ Enter choice:
 >They can also be run manually from the IVG directory.  
 
 >The test results will be stored in /root/IVG/aovs_2.6B on the device executing the script.  
+
+
+### Test Case 4 & 8
+> Please note that test case 4 & 8 involve setting up an IXIA™ testing device. Many customers do not own such a device and thus we have removed them from the menu. Please contact us should you like to test our device using your IXIA™ testing device.
 
