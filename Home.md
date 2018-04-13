@@ -11,7 +11,7 @@ git clone https://github.com/netronome-support/IVG
 #### Download AOVS packages and kernel packages from https://support.netronome.com/
 
 >Download AOVS packages to /root of the device executing the script.  
->If the IVG script prompts for kernel packages, they can be downloaded form the Netronome support site.
+>If the IVG script prompts for kernel packages, they can be downloaded from the Netronome support site.
 
 ### AOVS-TC
 >All AOVS-TC firmware will be up streamed in linux-firmware package if version is > RHEL 7.5 or Ubuntu 18.04. If not the 
@@ -59,20 +59,18 @@ Enter choice:
 
 >Enter the two IP addresses of the test devices when prompted.  
 
-#### b) Download and install Agilio OVS
+#### b/B) Download and install Agilio OVS
 
 >Download the applicable file from the Netronome support site to the /root directory of the device executing the script.  
 
 >Select option b)  
 
->If the hosts are running CentOS the script may prompt the user to download a compatible kernel.
+>If the hosts are running a outdated kernel the script may prompt the user to download a compatible kernel using a script provided.
 
->Please use option r) to reboot the devices after installing a new kernel and AOVS respectively  
-
-##### OPTIONAL
->Download the kernel packages to the /root directory of the device executing the script and rerun option b)
+>Please use option r) to reboot the devices after installing a new kernel and AOVS respectively.  
 
 #### c) Create backing image 
+>Select the preferred VM operating system using option o).
 >Select option c) to create a backing image for the VM's that will be used in the test cases.
 
 #### Test cases
@@ -82,7 +80,3 @@ Enter choice:
 
 >The test results will be stored in /root/IVG/aovs_2.6B on the device executing the script.  
 
-##### Test Case 11 - KOVS test
->Before executing test case 11, run option k) to install and configure KOVS.  
-
->Please use option r) to reboot the devices after installing KOVS.  
