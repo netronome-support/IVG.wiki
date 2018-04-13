@@ -14,8 +14,12 @@ git clone https://github.com/netronome-support/IVG
 #### Download AOVS packages and kernel packages from https://support.netronome.com/
 
 >Download AOVS packages to /root of the device executing the script.  
->If the IVG script prompts for kernel packages, they can be downloaded form the Netronome support site.
+>If the IVG script prompts for kernel packages, they can be downloaded from the Netronome support site.
 
+### AOVS-TC
+
+>Our AOVS-TC firmware will be up streamed in RHEL 7.5 & Ubuntu 18.04. If you have a earlier version please download the required firmware from our support site.
+> https://support.netronome.com/
 
 ### Run the TMUX script to start the guided IVG
 ```
