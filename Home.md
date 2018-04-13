@@ -21,21 +21,28 @@ cd /IVG/aovs2.6_B/
 ### The script menu
 ```
 Please choose a option
+
+O) Toggle between AOVS / OVS_TC          Setting: OVS_TC
+o) Toggle between VM operating systems   Setting: ubuntu
+f) Change number of Openflow rules to install:   Setting: 64000
+
 a) Connect to DUT's
 b) Install/Re-install Agilio-OVS
+B) Install OVS-TC
 c) Create backing image for test VM's (Only done once)
+
 1) Test Case 1 (Simple ping between hosts)
 2) Test Case 2 (DPDK-pktgen VM-VM uni-directional SR-IOV)
 3) Test Case 3 (DPDK-pktgen VM-VM uni-directional SR-IOV VXLAN)
-4) Test case 4 (DPDK-Pktgen Rx -> Ixia Tx SR-IOV)
 6) Test case 6 (DPDK-pktgen VM-VM uni-directional XVIO)
 7) Test Case 7 (DPDK-pktgen VM-VM uni-directional XVIO VXLAN)
-8) Test Case 8 (DPDK-Pktgen Rx -> Ixia Tx XVIO)
-11) Test Case 10 (DPDK-pktgen VM-Vm uni-directional KOVS Intel XL710)
-k) Setup test case 10
+
 r) Reboot host machines
+d) Set up DPDK OVS
 x) Exit
+
 Enter choice:
+
 ```
 
 ### Execution
