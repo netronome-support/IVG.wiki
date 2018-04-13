@@ -3,7 +3,7 @@
 Various test cases are illustrated in this repo to demonstrate the advantage of Netronome Agilio smart NIC technology and Accelerated Agilio OVS (AOVS)
 The script can be run on one of the two devices connected back to back, or alternatively on a third device.
 
-
+![IVG Setup](IVG/Vector Diagrams/Graphics/IVG Setup.PNG)
 
 ### To get started using this repo, first clone it:
 ```
