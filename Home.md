@@ -70,6 +70,7 @@ Enter choice:
 
 #### c) Create backing image 
 >Select the preferred VM operating system using option o).
+
 >Select option c) to create a backing image for the VM's that will be used in the test cases.
 
 #### Test cases
